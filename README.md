@@ -57,9 +57,9 @@ Git | VS Code | Swagger UI (Basic) | Figma | Trello (Basic)
 
 ## 📫 Contact Me
 - **Email:** bhavyasreechebrolu@gmail.com  
-- **Portfolio:** [Link](https://my-portfolio-eta-one-72.vercel.app/)  
-- **LinkedIn:** [Link](https://www.linkedin.com/in/bhavyasree-chebrolu-a218002b7/)  
+- **Portfolio:** https://my-portfolio-eta-one-72.vercel.app/
+- **LinkedIn:** https://www.linkedin.com/in/bhavyasree-chebrolu-a218002b7/ 
 
 ---
 
-✨ *“The stars shine the brightest when the night is darkest.” – RM, BTS*
+✨ *“The stars shine the brightest when the night is darkest.” 

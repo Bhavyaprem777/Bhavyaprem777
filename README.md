@@ -1,5 +1,5 @@
 # 👋 Hi, I’m Bhavyasree Chebrolu
-**Aspiring Software Developer | MERN Stack Enthusiast | AI & NLP Researcher**
+**Computer Science graduate | Exploring AI, NLP & research | Building meaningful solutions through technology.**
 
 💜 I love building **full-stack web apps**, working on **AI & NLP projects**, and contributing to **impactful solutions**.  
 
@@ -8,22 +8,22 @@
 ## 🛠️ Skills & Tools
 
 **💻 Programming Languages:**  
-Java (Intermediate) | C (Basic) | Python (Basic) | JavaScript  
+Java | JavaScript | Python (Basic)   
 
 **🌐 Frontend Technologies:**  
-React.js | Next.js | HTML5 | CSS3 | Tailwind CSS  
+React.js | HTML5 | CSS3 | Tailwind CSS  
 
 **⚙️ Backend Technologies:**  
 Node.js | Express.js | REST APIs | Flask (Basic)  
 
 **🗄️ Databases & API Testing:**  
-MongoDB | MySQL (Basic) | Postman (Basic)  
+Firebase | MySQL (Basic) 
 
 **🚀 DevOps & Deployment:**  
 Docker (Basic) | Vim | Vercel | Netlify  
 
 **🛠️ Development Tools:**  
-Git | VS Code | Swagger UI (Basic) | Figma | Trello (Basic)  
+Git | VS Code | Swagger UI (Basic) | Figma | Trello   
 
 ---
 

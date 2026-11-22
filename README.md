@@ -31,7 +31,7 @@ Git | VS Code | Swagger UI (Basic) | Figma | Trello
 ### 1️⃣ [Hospital Management Website](https://hospital-management-website-kappa.vercel.app/)
 - Full-stack web app with **hospital registration, doctor selection, vaccination updates**, and dynamic MongoDB integration.  
 
-### 2️⃣ [News Sentiment Analyzer](https://news-sentiment-analyzer-frontend.vercel.app/)
+### 2️⃣ [News Sentiment Analyzer](https://drive.google.com/file/d/1GaCzZ-UQ-wYyz3iQ67thYXcKaFsy4v9h/view)
 - **Sentiment analysis** for news articles with **key phrases, score, and visualizations** (pie & bar charts).  
 - Includes **history of analyses** with deletion option.  
 
@@ -42,7 +42,7 @@ Git | VS Code | Swagger UI (Basic) | Figma | Trello
 - **Sustainability-focused web app** connecting donors and recipients to minimize food wastage.  
 - Features **real-time geolocation, AI insights, and automated logistics**.  
 
-### 5️⃣ [Voice-Dubbing-App](https://voice-dub.netlify.app/)
+### 5️⃣ [Voice-Dubbing-App](https://drive.google.com/file/d/1Yx89zPL9BySLal9BLOVH2362KWL72IhT/view?usp=sharing)
 - **Voice dubbing web app** for creating dubbed audio content.  
 - Supports **uploading, processing, and downloading audio** with a simple interface.  
 

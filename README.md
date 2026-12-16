@@ -1,69 +1,82 @@
-# 👋 Hi, I’m Bhavyasree Chebrolu
-**Computer Science graduate | Exploring AI, NLP & research | Building meaningful solutions through technology.**
 
-💜 I love building **full-stack web apps**, working on **AI & NLP projects**, and contributing to **impactful solutions**.  
+# 👋 Hi, I'm Bhavyasree Chebrolu
+
+**Computer Science Graduate | Technology & Communication | Full-Stack Development | Technical Problem-Solving**
+
+💜 I enjoy exploring the intersection of technology and people — understanding technical challenges, building practical solutions, and communicating ideas clearly. With experience in full-stack development, API integrations, and application troubleshooting, I love connecting the dots between how technology works and how it can solve real-world problems.
+
+I'm also curious about AI and NLP, and interested in exploring their applications through projects and research.
 
 ---
 
-## 🛠️ Skills & Tools
+## 🛠️ Skills & Technologies
 
-**💻 Programming Languages:**  
-Java | JavaScript | Python (Basic)   
+**🔍 API, Data & Research:**  
+REST APIs | Postman | Swagger UI | Python | SQL (MySQL) | JSON | API Debugging & Testing
 
-**🌐 Frontend Technologies:**  
-React.js | HTML5 | CSS3 | Tailwind CSS  
+**🎨 Frontend & Prototyping:**  
+Figma | React.js | JavaScript | HTML5 | CSS3 | Tailwind CSS
 
-**⚙️ Backend Technologies:**  
-Node.js | Express.js | REST APIs | Flask (Basic)  
+**⚙️ Backend & Databases:**  
+Node.js | Express.js | Flask | Firebase
 
-**🗄️ Databases & API Testing:**  
-Firebase | MySQL (Basic) 
-
-**🚀 DevOps & Deployment:**  
-Docker (Basic) | Vim | Vercel | Netlify  
-
-**🛠️ Development Tools:**  
-Git | VS Code | Swagger UI (Basic) | Figma | Trello   
+**🚀 Tools & Workflow:**  
+Git | Trello | VS Code | Confluence
 
 ---
 
 ## 🚀 Projects & Work
+
 ### 1️⃣ [Hospital Management Website](https://hospital-management-website-kappa.vercel.app/)
-- Full-stack web app with **hospital registration, doctor selection, vaccination updates**, and dynamic MongoDB integration.  
+- Full-stack web application featuring **hospital registration, doctor selection, vaccination updates**, and dynamic MongoDB integration.
+- 🔗 **[Explore Live Application](https://hospital-management-website-kappa.vercel.app/)**
 
 ### 2️⃣ [News Sentiment Analyzer](https://drive.google.com/file/d/1GaCzZ-UQ-wYyz3iQ67thYXcKaFsy4v9h/view)
-- **Sentiment analysis** for news articles with **key phrases, score, and visualizations** (pie & bar charts).  
-- Includes **history of analyses** with deletion option.  
+- AI/NLP-based application that analyzes news articles and presents **sentiment scores, key phrases, and visualizations**.
+- Includes analysis history with a deletion option.
+- 🎥 **[Watch Project Demo](https://drive.google.com/file/d/1GaCzZ-UQ-wYyz3iQ67thYXcKaFsy4v9h/view)**
 
 ### 3️⃣ [Portfolio Website](https://my-portfolio-eta-one-72.vercel.app/)
-- Showcase of **projects, skills, and achievements** with a clean and responsive design.  
+- Personal portfolio showcasing my **projects, technical skills, and development journey**.
+- 🔗 **[Visit Portfolio](https://my-portfolio-eta-one-72.vercel.app/)**
 
 ### 4️⃣ [Zero-Waste](https://zero-waste-swart.vercel.app/home)
-- **Sustainability-focused web app** connecting donors and recipients to minimize food wastage.  
-- Features **real-time geolocation, AI insights, and automated logistics**.  
+- Sustainability-focused web application connecting **food donors and recipients** to help minimize food wastage.
+- Features geolocation-based functionality and AI-driven insights.
+- 🔗 **[Explore Live Application](https://zero-waste-swart.vercel.app/home)**
 
-### 5️⃣ [Voice-Dubbing-App](https://drive.google.com/file/d/1Yx89zPL9BySLal9BLOVH2362KWL72IhT/view?usp=sharing)
-- **Voice dubbing web app** for creating dubbed audio content.  
-- Supports **uploading, processing, and downloading audio** with a simple interface.  
-
-  
+### 5️⃣ [Voice Dubbing Application](https://drive.google.com/file/d/1Yx89zPL9BySLal9BLOVH2362KWL72Ih/view?usp=sharing)
+- Web application for creating dubbed audio content.
+- Supports **audio uploading, processing, and downloading** through a simple interface.
+- 🎥 **[Watch Project Demo](https://drive.google.com/file/d/1Yx89zPL9BySLal9BLOVH2362KWL72Ih/view?usp=sharing)**
 
 ---
 
-## 📈 GitHub Stats
+## 🌱 Currently Exploring
 
-![Bhavysree's GitHub stats](https://github-readme-stats.vercel.app/api?username=Bhavyaprem777&show_icons=true&theme=dracula)
+- 🚀 **Software Incident Intelligence Hub:** Building a project focused on understanding software incidents, identifying recurring issues, and making technical insights easier to investigate.
+- 🔗 **APIs & Integrations:** Strengthening my understanding of REST APIs, API debugging, testing, and application workflows.
+- 💻 **Computer Science Fundamentals:** Revisiting core concepts and strengthening my problem-solving skills.
+- 🤖 **AI & NLP:** Exploring practical applications and gradually developing my interest in research.
+
+---
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Bhavyaprem777&show_icons=true&theme=dracula)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Bhavyaprem777&layout=compact&theme=dracula)
 
+---
+
+## 📫 Let's Connect
+
+- **Email:** [bhavyasreechebrolu@gmail.com](mailto:bhavyasreechebrolu@gmail.com)
+- **Portfolio:** [my-portfolio](https://my-portfolio-eta-one-72.vercel.app/)
+- **LinkedIn:** [Bhavyasree Chebrolu](https://www.linkedin.com/in/bhavyasree-chebrolu-a218002b7/)
 
 ---
 
-## 📫 Contact Me
-- **Email:** bhavyasreechebrolu@gmail.com  
-- **Portfolio:** https://my-portfolio-eta-one-72.vercel.app/
-- **LinkedIn:** https://www.linkedin.com/in/bhavyasree-chebrolu-a218002b7/ 
+✨ *"Great things are built one line of code, one challenge, and one lesson at a time."* 💜
 
----
-
-✨ *“The stars shine the brightest when the night is darkest.” 
+🌻 **Always curious. Always learning. Always building.**

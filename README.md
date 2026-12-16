@@ -48,7 +48,7 @@ Git | Trello | VS Code | Confluence
 ### 5️⃣ [Voice Dubbing Application](https://drive.google.com/file/d/1Yx89zPL9BySLal9BLOVH2362KWL72Ih/view?usp=sharing)
 - Web application for creating dubbed audio content.
 - Supports **audio uploading, processing, and downloading** through a simple interface.
-- 🎥 **[Watch Project Demo](https://drive.google.com/file/d/1Yx89zPL9BySLal9BLOVH2362KWL72Ih/view?usp=sharing)**
+- 🎥 **[Watch Project Demo](https://drive.google.com/file/d/1Yx89zPL9BySLal9BLOVH2362KWL72IhT/view)**
 
 ---
 

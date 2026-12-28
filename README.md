@@ -1,82 +1,81 @@
+# Bhavyasree Chebrolu
 
-# 👋 Hi, I'm Bhavyasree Chebrolu
+**B.Tech CSE Graduate (2026)** · Full-Stack & API Diagnostics · ML, NLP & AI Research
 
-**Computer Science Graduate | Technology & Communication | Full-Stack Development | Technical Problem-Solving**
+I build full-stack web applications and diagnostic workflows, with a strong focus on **root-cause debugging**, **blending technology and communication** (API docs, runbooks, stakeholder clarity), and **research in Machine Learning, NLP, and AI**.
 
-💜 I enjoy exploring the intersection of technology and people — understanding technical challenges, building practical solutions, and communicating ideas clearly. With experience in full-stack development, API integrations, and application troubleshooting, I love connecting the dots between how technology works and how it can solve real-world problems.
-
-I'm also curious about AI and NLP, and interested in exploring their applications through projects and research.
-
----
-
-## 🛠️ Skills & Technologies
-
-**🔍 API, Data & Research:**  
-REST APIs | Postman | Swagger UI | Python | SQL (MySQL) | JSON | API Debugging & Testing
-
-**🎨 Frontend & Prototyping:**  
-Figma | React.js | JavaScript | HTML5 | CSS3 | Tailwind CSS
-
-**⚙️ Backend & Databases:**  
-Node.js | Express.js | Flask | Firebase
-
-**🚀 Tools & Workflow:**  
-Git | Trello | VS Code | Confluence
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhavyasree-chebrolu-a218002b7/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Bhavyaprem777)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=flat-square&logo=vercel&logoColor=white)](https://my-portfolio-eta-one-72.vercel.app/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:bhavyasreechebrolu@gmail.com)
 
 ---
 
-## 🚀 Projects & Work
+## Snapshot
 
-### 1️⃣ [Hospital Management Website](https://hospital-management-website-kappa.vercel.app/)
-- Full-stack web application featuring **hospital registration, doctor selection, vaccination updates**, and dynamic MongoDB integration.
-- 🔗 **[Explore Live Application](https://hospital-management-website-kappa.vercel.app/)**
-
-### 2️⃣ [News Sentiment Analyzer](https://drive.google.com/file/d/1GaCzZ-UQ-wYyz3iQ67thYXcKaFsy4v9h/view)
-- AI/NLP-based application that analyzes news articles and presents **sentiment scores, key phrases, and visualizations**.
-- Includes analysis history with a deletion option.
-- 🎥 **[Watch Project Demo](https://drive.google.com/file/d/1GaCzZ-UQ-wYyz3iQ67thYXcKaFsy4v9h/view)**
-
-### 3️⃣ [Portfolio Website](https://my-portfolio-eta-one-72.vercel.app/)
-- Personal portfolio showcasing my **projects, technical skills, and development journey**.
-- 🔗 **[Visit Portfolio](https://my-portfolio-eta-one-72.vercel.app/)**
-
-### 4️⃣ [Zero-Waste](https://zero-waste-swart.vercel.app/home)
-- Sustainability-focused web application connecting **food donors and recipients** to help minimize food wastage.
-- Features geolocation-based functionality and AI-driven insights.
-- 🔗 **[Explore Live Application](https://zero-waste-swart.vercel.app/home)**
-
-### 5️⃣ [Voice Dubbing Application](https://drive.google.com/file/d/1Yx89zPL9BySLal9BLOVH2362KWL72Ih/view?usp=sharing)
-- Web application for creating dubbed audio content.
-- Supports **audio uploading, processing, and downloading** through a simple interface.
-- 🎥 **[Watch Project Demo](https://drive.google.com/file/d/1Yx89zPL9BySLal9BLOVH2362KWL72IhT/view)**
+| Pillar | Highlights |
+| :--- | :--- |
+| **Education** | B.Tech in Computer Science & Engineering, Mohan Babu University (2026 · CGPA: 9.97) |
+| **Debugging & Ops** | Building **Software Incident Intelligence Hub** — tracking API, auth, and sync failures paired with structured troubleshooting playbooks |
+| **Internships** | **Bizowl** (multi-panel portals, real-time chat/video, payment flows) & **Swiftze** (marketplace UI, REST API validation via Swagger UI & curl) |
+| **Research Interests** | Machine Learning, NLP (LLMs, RAG, sentiment/speech), Trustworthy AI; distributed systems & blockchain sharding (paper accepted for publication) |
+| **Tech & Comm** | Translating API behavior, incident logs, and model outputs into clear specs, SOPs, and UI flows |
 
 ---
 
-## 🌱 Currently Exploring
+## Core Stack
 
-- 🚀 **Software Incident Intelligence Hub:** Building a project focused on understanding software incidents, identifying recurring issues, and making technical insights easier to investigate.
-- 🔗 **APIs & Integrations:** Strengthening my understanding of REST APIs, API debugging, testing, and application workflows.
-- 💻 **Computer Science Fundamentals:** Revisiting core concepts and strengthening my problem-solving skills.
-- 🤖 **AI & NLP:** Exploring practical applications and gradually developing my interest in research.
+**Frontend & UI**  
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+
+**Backend, APIs & Data**  
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+**Diagnostics, Docs & Tooling**  
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=flat-square&logo=confluence&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
 ---
 
-## 📊 GitHub Stats
+## Selected Work
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Bhavyaprem777&show_icons=true&theme=dracula)
+| Project | Domain | Summary & Links |
+| :--- | :--- | :--- |
+| **Software Incident Intelligence Hub** | Diagnostics & Docs | In-progress hub logging recurring e-commerce/API failures with actionable playbooks. [github](https://github.com/Bhavyaprem777/Software_Incident_Intelligence_Hub) |
+| **Hospital Management Website** | Full-Stack | Hospital registration, doctor selection, vaccination updates, and MongoDB persistence. [Live](https://hospital-management-website-kappa.vercel.app/) |
+| **News Sentiment Analyzer** | AI / NLP | Article sentiment scoring, key-phrase extraction, visualizations, and history controls. [Demo](https://drive.google.com/file/d/1GaCzZ-UQ-wYyz3iQ67thYXcKaFsy4v9h/view) |
+| **Voice Dubbing Application** | Speech & Media | Audio upload, processing, and download workflow for dubbed content. [Demo](https://drive.google.com/file/d/1Yx89zPL9BySLal9BLOVH2362KWL72Ih/view?usp=sharing) |
+| **Zero-Waste** | Full-Stack & Geo | Geolocation-driven donor/recipient matching with insights to curb food waste. [Live](https://zero-waste-swart.vercel.app/home) |
+| **Portfolio Website** | Frontend | Overview of projects, engineering notes, and technical profile. [Live](https://my-portfolio-eta-one-72.vercel.app/) |
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Bhavyaprem777&layout=compact&theme=dracula)
+> **Contribution Graph Note:** Much of my 2025–2026 internship engineering work lived in private organization repositories and is not reflected in public GitHub activity.
 
 ---
 
-## 📫 Let's Connect
+## GitHub Metrics
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=Bhavyaprem777&show_icons=true&theme=dracula&hide_border=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bhavyaprem777&layout=compact&theme=dracula&hide_border=true" alt="Top Languages" />
+</p>
+
+---
+
+## Contact
 
 - **Email:** [bhavyasreechebrolu@gmail.com](mailto:bhavyasreechebrolu@gmail.com)
-- **Portfolio:** [my-portfolio](https://my-portfolio-eta-one-72.vercel.app/)
-- **LinkedIn:** [Bhavyasree Chebrolu](https://www.linkedin.com/in/bhavyasree-chebrolu-a218002b7/)
-
----
-
-✨ *"Great things are built one line of code, one challenge, and one lesson at a time."* 💜
-
-🌻 **Always curious. Always learning. Always building.**
+- **LinkedIn:** [bhavyasree-chebrolu-a218002b7](https://www.linkedin.com/in/bhavyasree-chebrolu-a218002b7/)
+- **Portfolio:** [my-portfolio-eta-one-72.vercel.app](https://my-portfolio-eta-one-72.vercel.app/)

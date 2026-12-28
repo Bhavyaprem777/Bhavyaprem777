@@ -1,4 +1,4 @@
-# Bhavyasree Chebrolu
+# <img src="https://img.shields.io/badge/-BC-0F766E?style=flat-square" alt="BC" valign="middle" /> Bhavyasree Chebrolu
 
 **B.Tech CSE Graduate (2026)** · Full-Stack & API Diagnostics · ML, NLP & AI Research
 
@@ -11,19 +11,19 @@ I build full-stack web applications and diagnostic workflows, with a strong focu
 
 ---
 
-## Snapshot
+## ![Snapshot](https://img.shields.io/badge/SNAPSHOT-0F766E?style=for-the-badge&style=flat-square)
 
 | Pillar | Highlights |
 | :--- | :--- |
 | **Education** | B.Tech in Computer Science & Engineering, Mohan Babu University (2026 · CGPA: 9.97) |
-| **Debugging & Ops** | Building **Software Incident Intelligence Hub** — tracking API, auth, and sync failures paired with structured troubleshooting playbooks |
+| **Debugging & Ops** | Building [Software Incident Intelligence Hub](https://github.com/Bhavyaprem777/Software_Incident_Intelligence_Hub) — tracking API, auth, and sync failures paired with structured troubleshooting playbooks |
 | **Internships** | **Bizowl** (multi-panel portals, real-time chat/video, payment flows) & **Swiftze** (marketplace UI, REST API validation via Swagger UI & curl) |
 | **Research Interests** | Machine Learning, NLP (LLMs, RAG, sentiment/speech), Trustworthy AI; distributed systems & blockchain sharding (paper accepted for publication) |
 | **Tech & Comm** | Translating API behavior, incident logs, and model outputs into clear specs, SOPs, and UI flows |
 
 ---
 
-## Core Stack
+## ![Core Stack](https://img.shields.io/badge/CORE%20STACK-1D4ED8?style=for-the-badge&style=flat-square)
 
 **Frontend & UI**  
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
@@ -50,14 +50,14 @@ I build full-stack web applications and diagnostic workflows, with a strong focu
 
 ---
 
-## Selected Work
+## ![Selected Work](https://img.shields.io/badge/SELECTED%20WORK-4338CA?style=for-the-badge&style=flat-square)
 
 | Project | Domain | Summary & Links |
 | :--- | :--- | :--- |
-| **Software Incident Intelligence Hub** | Diagnostics & Docs | In-progress hub logging recurring e-commerce/API failures with actionable playbooks. [github](https://github.com/Bhavyaprem777/Software_Incident_Intelligence_Hub) |
+| **Software Incident Intelligence Hub** | Diagnostics & Docs | In-progress hub logging recurring e-commerce/API failures with actionable playbooks. [GitHub](https://github.com/Bhavyaprem777/Software_Incident_Intelligence_Hub) |
 | **Hospital Management Website** | Full-Stack | Hospital registration, doctor selection, vaccination updates, and MongoDB persistence. [Live](https://hospital-management-website-kappa.vercel.app/) |
 | **News Sentiment Analyzer** | AI / NLP | Article sentiment scoring, key-phrase extraction, visualizations, and history controls. [Demo](https://drive.google.com/file/d/1GaCzZ-UQ-wYyz3iQ67thYXcKaFsy4v9h/view) |
-| **Voice Dubbing Application** | Speech & Media | Audio upload, processing, and download workflow for dubbed content. [Demo](https://drive.google.com/file/d/1Yx89zPL9BySLal9BLOVH2362KWL72Ih/view?usp=sharing) |
+| **Voice Dubbing Application** | Speech & Media | Audio upload, processing, and download workflow for dubbed content. [Demo](https://drive.google.com/file/d/1Yx89zPL9BySLal9BLOVH2362KWL72IhT/view) |
 | **Zero-Waste** | Full-Stack & Geo | Geolocation-driven donor/recipient matching with insights to curb food waste. [Live](https://zero-waste-swart.vercel.app/home) |
 | **Portfolio Website** | Frontend | Overview of projects, engineering notes, and technical profile. [Live](https://my-portfolio-eta-one-72.vercel.app/) |
 
@@ -65,16 +65,17 @@ I build full-stack web applications and diagnostic workflows, with a strong focu
 
 ---
 
-## GitHub Metrics
+## ![Profile Signals](https://img.shields.io/badge/PROFILE%20SIGNALS-334155?style=for-the-badge&style=flat-square)
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Bhavyaprem777&show_icons=true&theme=dracula&hide_border=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bhavyaprem777&layout=compact&theme=dracula&hide_border=true" alt="Top Languages" />
-</p>
+| Metric | Value |
+| :--- | :--- |
+| **Public Repositories** | 11 |
+| **Public Contributions (Last Year)** | 44 (24 commits across 7 repos in Dec 2026) |
+| **GitHub Highlights** | Pull Shark (x2), YOLO |
 
 ---
 
-## Contact
+## ![Contact](https://img.shields.io/badge/CONTACT-0F766E?style=for-the-badge&style=flat-square)
 
 - **Email:** [bhavyasreechebrolu@gmail.com](mailto:bhavyasreechebrolu@gmail.com)
 - **LinkedIn:** [bhavyasree-chebrolu-a218002b7](https://www.linkedin.com/in/bhavyasree-chebrolu-a218002b7/)

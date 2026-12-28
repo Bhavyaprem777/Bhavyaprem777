@@ -1,4 +1,4 @@
-# <img src="https://img.shields.io/badge/-BC-0F766E?style=flat-square" alt="BC" valign="middle" /> Bhavyasree Chebrolu
+# [![BC](https://img.shields.io/badge/-BC-0F766E?style=for-the-badge)](https://github.com/Bhavyaprem777) Bhavyasree Chebrolu
 
 **B.Tech CSE Graduate (2026)** · Full-Stack & API Diagnostics · ML, NLP & AI Research
 
@@ -64,19 +64,22 @@ I build full-stack web applications and diagnostic workflows, with a strong focu
 > **Contribution Graph Note:** Much of my 2025–2026 internship engineering work lived in private organization repositories and is not reflected in public GitHub activity.
 
 ---
-
 ## ![Profile Signals](https://img.shields.io/badge/PROFILE%20SIGNALS-334155?style=for-the-badge&style=flat-square)
 
 | Metric | Value |
 | :--- | :--- |
-| **Public Repositories** | 11 |
+| **Public Repositories** | *11* |
 | **Public Contributions (Last Year)** | 44 (24 commits across 7 repos in Dec 2026) |
+| **2025 Commits (Local / Private)** | *170 total Contributions`* |
+| **2026 Commits (Local / Private)** | *230+ private commits`* |
 | **GitHub Highlights** | Pull Shark (x2), YOLO |
 
 ---
 
 ## ![Contact](https://img.shields.io/badge/CONTACT-0F766E?style=for-the-badge&style=flat-square)
 
-- **Email:** [bhavyasreechebrolu@gmail.com](mailto:bhavyasreechebrolu@gmail.com)
-- **LinkedIn:** [bhavyasree-chebrolu-a218002b7](https://www.linkedin.com/in/bhavyasree-chebrolu-a218002b7/)
-- **Portfolio:** [my-portfolio-eta-one-72.vercel.app](https://my-portfolio-eta-one-72.vercel.app/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:bhavyasreechebrolu@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhavyasree-chebrolu-a218002b7)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=flat-square&logo=vercel&logoColor=white)](https://my-portfolio-eta-one-72.vercel.app)
+
+> *"Clarity is the quietest form of engineering—make the system understandable, and the rest follows."*
